@@ -1,0 +1,12 @@
+# Build artifacts
+/build/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Editor / OS
+.DS_Store
+*.swp
